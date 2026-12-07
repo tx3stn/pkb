@@ -1,4 +1,4 @@
-FROM ghcr.io/charmbracelet/vhs:v0.12.1
+FROM ghcr.io/charmbracelet/vhs:v2.0.0
 
 RUN apt-get -y install --no-install-recommends neovim xclip
 
