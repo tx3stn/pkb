@@ -1,7 +1,7 @@
 {
 	"$schema": "./schema.json",
 	"accessible_mode": false,
-	"directory": "testdata/output",
+	"directory": "/notes",
 	"editor": "nvim",
 	"ignore_dirs": [
 		".git",
