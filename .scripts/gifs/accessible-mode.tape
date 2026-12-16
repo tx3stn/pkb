@@ -6,7 +6,7 @@ Output accessible-mode.gif
 # edit accessible_mode value in config file
 Set TypingSpeed 0s
 Hide
-Type "sed -i 's/false/true/g' schema/example.config.json"
+Type "sed -i 's/false/true/g' /root/.config/pkb/pkb.json"
 Enter
 Type "clear"
 Enter
@@ -28,10 +28,3 @@ Sleep 0.4s
 Type "important file"
 Enter
 Sleep 3s
-
-# revert accessible_mode value in config file
-Set TypingSpeed 0s
-Hide
-Type "sed -i 's/true/false/g' schema/example.config.json"
-Enter
-Show
