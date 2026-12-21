@@ -8,7 +8,7 @@ COPY . .
 ARG VERSION
 RUN CGO_ENABLED=0 go build -ldflags "-X github.com/tx3stn/pkb/cmd.Version=${VERSION}" -o pkb
 
-FROM ghcr.io/charmbracelet/vhs:v2.0.0
+FROM ghcr.io/charmbracelet/vhs:v2.0.1
 
 RUN apt-get -y install --no-install-recommends neovim xclip
 
